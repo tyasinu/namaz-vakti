@@ -1,0 +1,13 @@
+TAMAMLANAN İLK SÜRÜM KAPSAMI
+- Günlük namaz vakitleri ekranı
+- Sıradaki vakit ve geri sayım
+- 81 il şehir seçimi
+- GPS konumu
+- Namaz bazlı bildirim zamanı
+- Bildirim sesi ve test bildirimi
+- Çevrimdışı son veri önbelleği
+- Android/iOS yerel izin yapılandırmaları
+
+DERLENMEMİŞ ÇIKTILAR
+- Android APK: Android SDK bulunan bir geliştirme bilgisayarında derlenir.
+- iOS IPA: macOS, Xcode ve Apple geliştirici imzası gerekir.

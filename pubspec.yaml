@@ -1,0 +1,38 @@
+name: namaz_vakti
+description: Namaz vakitleri, kıble, ilmihal, bildirim ve destekçi üyeliği uygulaması.
+publish_to: "none"
+version: 0.2.0+2
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_local_notifications: ^22.0.1
+  flutter_timezone: ^5.1.0
+  geolocator: ^14.0.3
+  flutter_compass: ^0.8.1
+  http: ^1.6.0
+  intl: ^0.20.3
+  shared_preferences: ^2.5.5
+  timezone: ^0.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/app_icon.png
+  min_sdk_android: 23
+  remove_alpha_ios: true
